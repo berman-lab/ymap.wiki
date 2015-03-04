@@ -1,5 +1,13 @@
 The various test files described can be downloaded from the “Example Datasets” tab in the user interface. The file links are organized relative to the figure in the paper which they contributed to, so you may have to look a bit to find the specific ones reference below.
 
+Note that some projects have dependencies as follows:
+
+* 8 -> 6 -> 4 -> 2
+* 13 -> 9 -> 7 -> 4 -> 2
+* 13 -> 10
+* 11 -> 10
+* 12 -> 10
+
 # The SnpCghArray module
 
 ## Project 1
@@ -46,6 +54,8 @@ Parental strain: [This strain is parental type]
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
 ## Project 4: Illustrate CNV estimates and SNP density changes in haploid derived from SC5314.
+
+Dependencies: [Project 1][], [Project 2][]
 
 Dataset Name: test_WGseq_12353_vs_SC5314  
 Ploidy of experiment: 1.0  
