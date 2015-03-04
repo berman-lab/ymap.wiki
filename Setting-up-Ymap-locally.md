@@ -28,4 +28,4 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   1. Reference genomes should have the chromosomes marked (the linked file is Assembly 21 with the chromosomes marked). We currently don't support Assemblies that come with hapmaps, so Assembly 22 won't work.
   2. Deselect the mtDNA from the chromosomes to process, otherwise it will cause errors down the line.
 
-Browse to http://localhost/index.php to use Ymap.
+Browse to [http://localhost/index.php](http://localhost/index.php) to use Ymap.
