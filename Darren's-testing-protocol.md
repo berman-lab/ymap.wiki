@@ -1,4 +1,4 @@
-The various test files described can be downloaded from the “Example Datasets” tab in the user interface. The file links are organized relative to the figure in the paper which they contributed to, so you may have to look a bit to find the specific ones reference below.
+The various test files described can be downloaded from the “Example Datasets” tab in the user interface. The file links are organized relative to the figure in the paper which they contributed to, so you may have to look a bit to find the specific ones referenced below.
 
 Note that some projects have dependencies as follows:
 
@@ -7,6 +7,8 @@ Note that some projects have dependencies as follows:
 * 13 -> 10
 * 11 -> 10
 * 12 -> 10
+
+***
 
 # The SnpCghArray module
 
@@ -20,6 +22,8 @@ Data type: SnpCgh microarray
 [Different selections for bias corrections.]  
 
 Select "Add SnpCgh array data…” button and choose an array dataset.  The specific dataset isn’t important for general testing.
+
+***
 
 # The WGseq module
 
@@ -151,6 +155,8 @@ Haplotype map: C_albicans_SC5314_A21-s02-m09-r07
 [Different selections for bias corrections.]  
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
+
+***
 
 # The ddRADseq module
 
