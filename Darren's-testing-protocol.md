@@ -14,9 +14,9 @@ Note that some projects have dependencies as follows:
 
 ## Project 1
 
-Dataset Name: test_SnpCghArray_Ss2
-Ploidy of experiment: 2.0
-Baseline ploidy: 2.0
+Dataset Name: test_SnpCghArray_Ss2  
+Ploidy of experiment: 2.0  
+Baseline ploidy: 2.0  
 Generate figure with annotations: Yes  
 Data type: SnpCgh microarray  
 [Different selections for bias corrections.]  
