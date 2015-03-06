@@ -14,7 +14,7 @@ Note that some projects have dependencies as follows:
 
 ## Project 1
 
-Dataset Name: test_SnpCghArray_12353  
+Dataset Name: test_SnpCghArray_Ss2  
 Ploidy of experiment: 1.0  
 Baseline ploidy: 1.0  
 Generate figure with annotations: Yes  
