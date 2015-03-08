@@ -143,7 +143,7 @@ Generate figure with annotations: Yes
 Data type: Whole Genome NGS  
 Read type: ["single-end reads” or "paired-end reads”]  
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: C_albicans_SC5314_A21-s02-m09-r07  
+Haplotype map: test_hapmap_1  
 [Different selections for bias corrections.]  
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
@@ -159,7 +159,7 @@ Generate figure with annotations: Yes
 Data type: Whole Genome NGS  
 Read type: ["single-end reads” or "paired-end reads”]  
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: C_albicans_SC5314_A21-s02-m09-r07  
+Haplotype map: test_hapmap_2  
 [Different selections for bias corrections.]  
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
