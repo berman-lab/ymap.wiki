@@ -59,7 +59,7 @@ Load one or two sequence files when prompted. These files should represent seque
 
 ## Project 4: Illustrate CNV estimates and SNP density changes in haploid derived from SC5314.
 
-Dependencies: [Project 2][]
+Dependencies: [Project 2]
 
 Dataset Name: test_WGseq_12353_vs_SC5314  
 Ploidy of experiment: 1.0  
@@ -90,6 +90,8 @@ Load one or two sequence files when prompted. These files should represent seque
 
 ## Project 6: Generate novel haplotype map 1
 
+Dependencies: [Project 4][Project 2]
+
 Hapmap Name: test_hapmap_1  
 Reference Diploid Genome: C_albicans_SC5314_vA21-s02-m-09-r07  
 Construct a hapmap from [one diploid] strains.  
@@ -105,6 +107,8 @@ Select colors you for each homolog (not cyan/magenta) in test_hapmap_1.
 Select “Finalize haplotype map.” button once it appears.
 
 ## Project 7: Generate novel haplotype map 2.
+
+Dependencies: [Project 4][Project 2]
 
 Hapmap Name: test_hapmap_2  
 Reference Diploid Genome: C_albicans_SC5314_vA21-s02-m-09-r07  
@@ -130,6 +134,8 @@ Select “Finalize haplotype map.” button once it appears.
 
 ## Project 8: Test novel haplotype map 1.
 
+Dependencies: [Project 6][Project 4][Project 2]
+
 Dataset Name: test_WGseq_12353_vs_hapmap_1  
 Ploidy of experiment: 1.0  
 Baseline ploidy: 1.0  
@@ -143,6 +149,8 @@ Haplotype map: C_albicans_SC5314_A21-s02-m09-r07
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
 ## Project 9: Test novel haplotype map 2.
+
+Dependencies: [Project 7][Project 4][Project 2]
 
 Dataset Name: test_WGseq_12353_vs_hapmap_2  
 Ploidy of experiment: 1.0  
@@ -177,6 +185,8 @@ Load ddRADseq TXT formatted data file for reference strain SC5314.
 
 ## Project 11: examine corrected CNV estimates and LOH vs parent dataset
 
+Dependencies: [Project 10]
+
 Dataset Name: test_ddRADseq_11461_vs_SC5314  
 Ploidy of experiment: 2.0  
 Baseline ploidy: 2.0  
@@ -192,6 +202,8 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 ## Project 12: examine corrected CNV estimates and LOH vs SC5314 haplotype map
 
+Dependencies: [Project 10]
+
 Dataset Name: test_ddRADseq_11461_vs_SC5314_and_hapmap  
 Ploidy of experiment: 2.0  
 Baseline ploidy: 2.0  
@@ -206,6 +218,8 @@ Parental strain: test_ddRADseq_SC5314
 Load ddRADseq TXT formatted data file for strain YJB11461.
 
 ## Project 13: examine corrected CNV estimates and LOH vs novel haplotype map
+
+Dependencies: [Project 9][Project 7][Project 4][Project 2]; [Project 10]
 
 Dataset Name: test_ddRADseq_11461_vs_SC5314_and_novelHapmap  
 Ploidy of experiment: 2.0  
