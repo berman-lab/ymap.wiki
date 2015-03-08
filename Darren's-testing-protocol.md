@@ -59,7 +59,7 @@ Load one or two sequence files when prompted. These files should represent seque
 
 ## Project 4: Illustrate CNV estimates and SNP density changes in haploid derived from SC5314.
 
-Dependencies: [Project 1][], [Project 2][]
+Dependencies: [Project 2][]
 
 Dataset Name: test_WGseq_12353_vs_SC5314  
 Ploidy of experiment: 1.0  
