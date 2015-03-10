@@ -61,6 +61,8 @@ Parental strain: [This strain is parental type]
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
+![Project 3 expected output.](https://farm8.staticflickr.com/7644/16564698457_f4d3873fd6_b.jpg)
+
 ## Project 4: Illustrate CNV estimates and SNP density changes in haploid derived from SC5314.
 
 Dependencies: [Project 2]
@@ -232,6 +234,8 @@ Parental strain: test_ddRADseq_SC5314
 [Different selections for bias corrections.]
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
+
+![Project 12 expected output.](https://farm9.staticflickr.com/8752/16771568011_d8d2866599_b.jpg)
 
 ## Project 13: examine corrected CNV estimates and LOH vs novel haplotype map
 
