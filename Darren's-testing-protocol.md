@@ -23,6 +23,8 @@ Data type: SnpCgh microarray
 
 Select "Add SnpCgh array data…” button and choose an array dataset.  The specific dataset isn’t important for general testing.
 
+![Project 1 expected output.](https://farm8.staticflickr.com/7282/16583241770_5beb0fbc05_b.jpg)
+
 ***
 
 # The WGseq module
@@ -41,7 +43,9 @@ Parental strain: [This strain is parental type]
 [Different selections for bias corrections.]  
 
 Load one or two sequence files when prompted. These files should represent sequencing data from SC5314.
-		
+
+![Project 2 expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
+
 ## Project 3: Illustrate CNV estimates and SNP density in haploid derived from SC5314.
 
 Dataset Name: test_WGseq_12353  
@@ -74,6 +78,8 @@ Parental strain: test_WGseq_SC5314
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
+![Project 4 expected output.](https://farm8.staticflickr.com/7641/16582795148_38afa3442e_b.jpg)
+
 ## Project 5: Illustrate CNV estimates and SNP density changes vs hapmap for SC5314.
 
 Dataset Name: test_WGseq_12353_vs_SC5314Hapmap  
@@ -87,6 +93,8 @@ Haplotype map: C_albicans_SC5314_A21-s02-m09-r07
 [Different selections for bias corrections.]  
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
+
+![Project 5 expected output.](https://farm8.staticflickr.com/7622/16582795308_481c964b3f_b.jpg)
 
 ## Project 6: Generate novel haplotype map 1
 
@@ -148,6 +156,8 @@ Haplotype map: test_hapmap_1
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
+![Project 8 expected output.](https://farm9.staticflickr.com/8684/16582969560_3e6252a9ae_b.jpg)
+
 ## Project 9: Test novel haplotype map 2.
 
 Dependencies: [Project 7][Project 4][Project 2]
@@ -163,6 +173,8 @@ Haplotype map: test_hapmap_2
 [Different selections for bias corrections.]  
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
+
+![Project 9 expected output.](https://farm9.staticflickr.com/8651/16150431923_7fb53e78ac_b.jpg)
 
 ***
 
@@ -183,6 +195,8 @@ Parental strain: [This strain is parental type]
 
 Load ddRADseq TXT formatted data file for reference strain SC5314.
 
+![Project 10 expected output.](https://farm8.staticflickr.com/7282/16563093517_230747bbe7_b.jpg)
+
 ## Project 11: examine corrected CNV estimates and LOH vs parent dataset
 
 Dependencies: [Project 10]
@@ -199,6 +213,8 @@ Parental strain: test_ddRADseq_SC5314
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
+
+![Project 11 expected output.](https://farm9.staticflickr.com/8612/16769209171_d9e1638c6b_b.jpg)
 
 ## Project 12: examine corrected CNV estimates and LOH vs SC5314 haplotype map
 
