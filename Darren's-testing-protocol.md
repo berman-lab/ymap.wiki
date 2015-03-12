@@ -159,7 +159,8 @@ Haplotype map: test_hapmap_1
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
-![Project 8 expected output.](https://farm9.staticflickr.com/8684/16582969560_3e6252a9ae_b.jpg)
+
+![Project 8 expected output.](https://farm8.staticflickr.com/7607/16791930661_657bf3d860_b.jpg)
 
 ## Project 9: Test novel haplotype map 2.
 
@@ -177,7 +178,7 @@ Haplotype map: test_hapmap_2
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
-![Project 9 expected output.](https://farm9.staticflickr.com/8651/16150431923_7fb53e78ac_b.jpg)
+![Project 9 expected output.](https://farm8.staticflickr.com/7646/16585775007_6538fab96a_b.jpg)
 
 ***
 
@@ -254,6 +255,8 @@ Parental strain: test_ddRADseq_SC5314
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
+
+![Project 13 expected output.](https://farm8.staticflickr.com/7623/16606920919_7e244e49e6_b.jpg)
 
 ## Project 14: examine corrected CNV estimates and LOH vs. novel haplotype map 2.
 
