@@ -2,11 +2,12 @@ The various test files described can be downloaded from the â€œExample Datasetsâ
 
 Note that some projects have dependencies as follows:
 
-* 8 -> 6 -> 4 -> 2
-* 13 -> 9 -> 7 -> 4 -> 2
-* 13 -> 10
 * 11 -> 10
 * 12 -> 10
+* 13 -> 10
+* 14 -> 10
+* 13 -> 8 -> 6 -> 4 -> 2
+* 14 -> 9 -> 7 -> 4 -> 2
 
 ***
 
