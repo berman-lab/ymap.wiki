@@ -182,7 +182,7 @@ Load one or two sequence files when prompted. These files should represent seque
 
 # The ddRADseq module
 
-## Project 10: setup reference dataset for normalization
+## Project 10: setup reference dataset for normalization.
 
 Dataset Name: test_ddRADseq_SC5314  
 Ploidy of experiment: 2.0  
@@ -199,7 +199,7 @@ Load ddRADseq TXT formatted data file for reference strain SC5314.
 
 ![Project 10 expected output.](https://farm8.staticflickr.com/7282/16563093517_230747bbe7_b.jpg)
 
-## Project 11: examine corrected CNV estimates and LOH vs parent dataset
+## Project 11: examine corrected CNV estimates and LOH vs parent dataset.
 
 Dependencies: [Project 10]
 
@@ -218,7 +218,7 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 ![Project 11 expected output.](https://farm9.staticflickr.com/8612/16769209171_d9e1638c6b_b.jpg)
 
-## Project 12: examine corrected CNV estimates and LOH vs SC5314 haplotype map
+## Project 12: examine corrected CNV estimates and LOH vs SC5314 haplotype map.
 
 Dependencies: [Project 10]
 
@@ -237,7 +237,24 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 ![Project 12 expected output.](https://farm9.staticflickr.com/8752/16771568011_d8d2866599_b.jpg)
 
-## Project 13: examine corrected CNV estimates and LOH vs novel haplotype map
+## Project 13: examine corrected CNV estimates and LOH vs. novel haplotype map 1.
+
+Dependencies: [Project 8][Project 6][Project 4][Project 2]; [Project 10]
+
+Dataset Name: test_ddRADseq_11461_vs_SC5314_and_novelHapmap  
+Ploidy of experiment: 2.0  
+Baseline ploidy: 2.0  
+Generate figure with annotations: Yes  
+Data type: ddRADseq  
+Read type: TXT file  
+Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
+Haplotype map: test_hapmap1  
+Parental strain: test_ddRADseq_SC5314  
+[Different selections for bias corrections.]  
+
+Load ddRADseq TXT formatted data file for strain YJB11461.
+
+## Project 14: examine corrected CNV estimates and LOH vs. novel haplotype map 2.
 
 Dependencies: [Project 9][Project 7][Project 4][Project 2]; [Project 10]
 
@@ -248,8 +265,10 @@ Generate figure with annotations: Yes
 Data type: ddRADseq  
 Read type: TXT file  
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: test_hapmap1 (or test_hapmap2)  
+Haplotype map: test_hapmap2  
 Parental strain: test_ddRADseq_SC5314  
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
+
+![Project 14 expected output.](https://farm8.staticflickr.com/7621/16603665540_2291410db4_b.jpg)
