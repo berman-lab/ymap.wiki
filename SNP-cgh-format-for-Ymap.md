@@ -1,8 +1,9 @@
 ### SNP-cgh format for [Ymap](http://lovelace-umh.cs.umn.edu/hapmap/bermanlab/)
 
-1. The number of header lines should be to 46 lines.
+1. The number of header lines should be 46 lines.
 2. The file should be saved as a tab-delimited-text file.
-3. The columns are:
+3. There are 34 columns.
+4. The column headers should be:
 
 NAME/ID	
 CONFIDENCE
