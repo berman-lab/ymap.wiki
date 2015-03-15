@@ -41,7 +41,7 @@ DISEASE
 GC CONTENT
 
 
-4. See correct file for example:
+* See correct file for example:
 
 
 Created by BlueFuse for Microarrays v3.6(7145)											
