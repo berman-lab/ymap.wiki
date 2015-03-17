@@ -11,6 +11,7 @@ Tab-delimited text with the following format :
 7th column: probe channel log2ratio data.
 
 Line 46 will contain column headers, as follows:
+
 NAME/ID	[ignored]	[ignored]	AMPCH1	AMPCH2	RATIO_CH1/CH2	LOG2RATIO_CH1/CH2
 
 Unused columns in each data lines should contain some text.
