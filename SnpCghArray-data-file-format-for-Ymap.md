@@ -12,6 +12,6 @@ Tab-delimited text with the following format :
 
 Line 46 will contain column headers, similar to: NAME/ID	[ignored]	[ignored]	AMPCH1	AMPCH2	RATIO_CH1/CH2	LOG2RATIO_CH1/CH2
 
-Unused columns in each data lines should contain some text.
+Unused columns 2 and 3 in each data lines should contain some text.
 
 Extra columns are ignored.
