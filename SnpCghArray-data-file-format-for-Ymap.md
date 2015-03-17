@@ -3,16 +3,14 @@
 1. SnpCgh microarray
 
 Tab-delimited text with the following format :
-46 header rows, followed by data rows.
-1st column: probe ID/name.
-4th column: probe channel 1 data.
-5th column: probe channel 2 data.
-6th column: probe channel ratio data.
-7th column: probe channel log2ratio data.
+46 header rows, followed by data rows with the following columns.
+* 1st column: probe ID/name.
+* 4th column: probe channel 1 data.
+* 5th column: probe channel 2 data.
+* 6th column: probe channel ratio data.
+* 7th column: probe channel log2ratio data.
 
-Line 46 will contain column headers, as follows:
-
-NAME/ID	[ignored]	[ignored]	AMPCH1	AMPCH2	RATIO_CH1/CH2	LOG2RATIO_CH1/CH2
+Line 46 will contain column headers, similar to: NAME/ID	[ignored]	[ignored]	AMPCH1	AMPCH2	RATIO_CH1/CH2	LOG2RATIO_CH1/CH2
 
 Unused columns in each data lines should contain some text.
 
