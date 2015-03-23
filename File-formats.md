@@ -22,3 +22,7 @@ chr_SNPdata - a two dimensional cell. The row indices are chromosomes. There are
 2. Unphased data - allelic ratios not correlated with a hapmap.
 3. Phased coordinates - the SNP coordinates correlated with a hapmap (if given).
 4. Unphased coordinates - the SNP coordinates not correlated with a hapmap.
+
+The 'data' columns contain a matrix of bins. Each bin contains a matrix of allelic ratios. Each ratio correlates to the corresponding base pair position in the 'coordinate' columns, which contain a matrix of bins, where each bin contains a matrix of base pair positions.
+
+So, for example, chr_SNPdata{2,2}(10)(5) is the 5-th unphased allelic ratio in the 10-th bin of the 2-nd chromosome. The base pair position of this SNP is stored in chr_SNPdata{2,4}(10)(5).
