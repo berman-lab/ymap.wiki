@@ -1,5 +1,7 @@
 The various test files described can be downloaded from the “Example Datasets” tab in the user interface. The file links are organized relative to the figure in the paper which they contributed to, so you may have to look a bit to find the specific ones referenced below.
 
+Where "different selections for bias corrections" is specified, the default bias corrections were applied for generating the associated cartoon, but it is also possible to play around with the bias corrections to make sure they work.
+
 Note that some projects have dependencies as follows:
 
 * 11 -> 10
