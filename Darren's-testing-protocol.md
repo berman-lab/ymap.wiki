@@ -278,3 +278,9 @@ Parental strain: test_ddRADseq_SC5314
 Load ddRADseq TXT formatted data file for strain YJB11461.
 
 ![Project 14 expected output.](https://farm8.staticflickr.com/7621/16603665540_2291410db4_b.jpg)
+
+## 'Project' 15: Check user-interface visualization of projects.
+
+Dependencies: Any user-installed project and any system-installed project.
+
+Confirm that both projects are displayed in the lower active-area and that both appear to have buttons available for all the different sub-figures associated with the project.
