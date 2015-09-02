@@ -26,3 +26,9 @@ chr_SNPdata - a two dimensional cell. The row indices are chromosomes. There are
 The 'data' columns contain a cell of bins. Each bin contains a matrix of allelic ratios. Each ratio correlates to the corresponding base pair position in the 'coordinate' columns, which contain a cell of bins, where each bin contains a matrix of base pair positions.
 
 So, for example, chr_SNPdata{3,2}{10}(5) is the 5-th unphased allelic ratio in the 10-th bin of the 3-rd chromosome. The base pair position of this SNP is stored in chr_SNPdata{3,4}{10}(5).
+
+# Hapmap
+
+## SNPdata_parent.txt
+
+This file goes through a few incarnations, the last of them being at the hands of hapmap.process_child.py. The last column is the "phase data", the values for which are defined in the script.
