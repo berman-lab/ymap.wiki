@@ -27,6 +27,17 @@ The 'data' columns contain a cell of bins. Each bin contains a matrix of allelic
 
 So, for example, chr_SNPdata{3,2}{10}(5) is the 5-th unphased allelic ratio in the 10-th bin of the 3-rd chromosome. The base pair position of this SNP is stored in chr_SNPdata{3,4}{10}(5).
 
+## dataBiases.txt
+
+The file consists of N lines, a boolean ('True' or 'False') on each line. Biases may be different for different sequencing technologies.
+
+### ddRADseq
+
+1. Length bias.
+2. GC bias.
+3. Repetitiveness bias.
+4. Chromosome end bias.
+
 # Hapmap
 
 ## SNPdata_parent.txt
