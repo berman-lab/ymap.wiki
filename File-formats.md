@@ -42,4 +42,6 @@ The file consists of N lines, a boolean ('True' or 'False') on each line. Biases
 
 ## SNPdata_parent.txt
 
-This file goes through a few incarnations, the last of them being at the hands of hapmap.process_child.py. The last column is the "phase data", the values for which are defined in the script.
+This file goes through a few incarnations, the last of them being at the hands of hapmap.process_child.py (called from hapmap.install_4.sh). The last column is the "phase data", the values for which are defined in the script.
+
+Later processed by e.g. dataset_process_For_SNP_analysis.WGseq.py, where phasings of 10, 11 and 12 are thrown out, to leave only 0 and 1. 0 is 'a' and 1 is 'b'.
