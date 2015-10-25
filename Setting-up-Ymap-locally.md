@@ -22,9 +22,8 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   7. [Seqtk](https://github.com/lh3/seqtk) - run ‘make’ in the source code directory.
   8. [Numpy](http://www.numpy.org) - 1.8.0
   9. [PyPy](http://pypy.org) - 2.5 - optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
-9. Update local_installed_programs.sh to point to the above software. Set $python_exec accordingly (if you don't have PyPy, set it to just 'python').
-10. Make Apache’s environment’s PATH point to the executables from the above list (bowtie2, FastQC, samtools) as well as Matlab (it does not seem to add itself to the standard bin directories - its own bin directory is in /Applications/MATLAB_R2014b.app/bin/ or similar). On Mac, see [here](http://stackoverflow.com/questions/6833939/path-environment-variable-for-apache2-on-mac). Verify with phpinfo() that Apache’s PATH is correct.
-11. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz).
+9. Update [local_installed_programs.sh] to point to the above software.
+10. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz).
   1. Reference genomes should have the chromosomes marked (the linked file is Assembly 21 with the chromosomes marked). We currently don't support Assemblies that come with hapmaps, so Assembly 22 won't work.
   2. Deselect the mtDNA from the chromosomes to process, otherwise it will cause errors down the line.
 
