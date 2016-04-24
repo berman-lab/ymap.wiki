@@ -31,6 +31,20 @@ So, for example, chr_SNPdata{3,2}{10}(5) is the 5-th unphased allelic ratio in t
 
 The file consists of N lines, a boolean ('True' or 'False') on each line. Biases may be different for different sequencing technologies.
 
+## putative_SNPs_v4.txt
+
+Created by [scripts_seqModules/]counts_SNPs_v5.py. Stores the list of all positions where more than two bases were seen (even if only once).
+
+Column format:
+1. Chromosome name
+2. Position in chromosome
+3. Reference base
+4. A reads
+5. T reads
+6. G reads
+7. C reads
+
+
 ### ddRADseq
 
 1. Length bias.
