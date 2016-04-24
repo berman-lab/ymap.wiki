@@ -36,6 +36,7 @@ The file consists of N lines, a boolean ('True' or 'False') on each line. Biases
 Created by [scripts_seqModules/]counts_SNPs_v5.py. Stores the list of all positions where more than two bases were seen (even if only once).
 
 Column format:
+
 1. Chromosome name
 2. Position in chromosome
 3. Reference base
@@ -43,7 +44,6 @@ Column format:
 5. T reads
 6. G reads
 7. C reads
-
 
 ### ddRADseq
 
