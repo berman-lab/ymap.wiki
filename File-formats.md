@@ -56,9 +56,9 @@ Column format:
 
 ## SNP_CNV_v1.txt
 
-Created by: counts_CNVs-SNPs_v1.py.
-Source: samtools pileup.
-Description: read data per each position.
+Created by: counts_CNVs-SNPs_v1.py. <br/>
+Source: samtools pileup. <br/>
+Description: read data per each position. <br/>
 
 Column format:
 
@@ -70,6 +70,21 @@ Column format:
 6. T reads
 7. G reads
 8. C reads
+
+## SNPdata_parent.txt
+
+Created by: hapmap.preprocess_parent.py in LOH mode. <br/>
+Source: putative_SNPs_v4.txt from the parent project (self if no other parent specified). <br/>
+Description: a list of "called" SNPs - those which are within the 25%-75% range, and those which are most frequent (so if there is a 31%/30%/29%/10% distribution, only the 31% and 30% will be used).
+
+Column format:
+
+1. Chromosome name
+2. Position
+3. Allele 1
+4. Allele 2
+
+(Alleles 1 and 2 are sorted alphabetically.)
 
 # Hapmap
 
