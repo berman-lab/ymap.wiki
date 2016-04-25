@@ -31,9 +31,18 @@ So, for example, chr_SNPdata{3,2}{10}(5) is the 5-th unphased allelic ratio in t
 
 The file consists of N lines, a boolean ('True' or 'False') on each line. Biases may be different for different sequencing technologies.
 
+### ddRADseq
+
+1. Length bias.
+2. GC bias.
+3. Repetitiveness bias.
+4. Chromosome end bias.
+
 ## putative_SNPs_v4.txt
 
-Created by [scripts_seqModules/]counts_SNPs_v5.py. Stores the list of all positions where more than two bases were seen (even if only once).
+Created by: [scripts_seqModules/]counts_SNPs_v5.py. <br/>
+Source: samtools pileup as input. <br/>
+Description: the list of all positions where more than two bases were seen (even if only once).
 
 Column format:
 
@@ -45,12 +54,22 @@ Column format:
 6. G reads
 7. C reads
 
-### ddRADseq
+## SNP_CNV_v1.txt
 
-1. Length bias.
-2. GC bias.
-3. Repetitiveness bias.
-4. Chromosome end bias.
+Created by: counts_CNVs-SNPs_v1.py.
+Source: samtools pileup.
+Description: read data per each position.
+
+Column format:
+
+1. Chromosome name
+2. Position
+3. Total reads in position (=read depth)
+4. Reference base
+5. A reads
+6. T reads
+7. G reads
+8. C reads
 
 # Hapmap
 
