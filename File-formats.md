@@ -86,6 +86,30 @@ Column format:
 
 (Alleles 1 and 2 are sorted alphabetically.)
 
+## preprocessed_SNPs.txt
+
+Created by: dataset_process_for_SNP_analysis[.WGseq].py in LOH mode. <br/>
+Source: SNP_CNV_v1.txt (called 'child' in the script), SNPdata_parent.txt (called 'parent' in the script) <br/>
+Description: SNP information - ratio, position, and BPs - per chromosome bins. Separated into phased and unphased lists. The lists are of the format "(x, y, z, ...)".
+
+Column format:
+
+1. Chromosome index (not the name!)
+2. First position of bin within the chromosome
+3. Last position of bin within the chromosome
+4. List of phased SNP ratios.
+5. List of unphased ratios.
+6. List of phased SNP positions.
+7. List of unphased SNP positions.
+8. List of phased alleles.
+9. List of unphased alleles.
+
+Allele format: "B:D/E".
+
+Unphased: 'B' is always Z. 'D' and 'E' are the 'parent' alleles.
+
+Unphased: 'B' is the most frequent allele.
+
 # Hapmap
 
 ## SNPdata_parent.txt
