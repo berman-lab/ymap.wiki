@@ -112,6 +112,29 @@ Unphased: 'B' is the most frequent allele.
 
 # Hapmap
 
+## haplotypeMap.txt
+
+Created by: hapmap.install_3.php, with data from hapmap.install_2.php <br/>
+Source: User input. <br/>
+Description: Used for diploid-based hapmaps. For each child dataset the user can specify which regions in the child belong to which chromosome homolog (this is presumably known in advance from LOH areas, which the child genome should contain).
+
+Row format:
+
+1. Reference genome (the diploid parent).
+2. Child genome (presumably, an LOH strain).
+3. C1(a[r1:r2] b[r3:r4]); C2(b[r5:r6]); - a list of chromosomes (can be a subset), each a list of homolog labels per the chromosome fragments.
+  1. 'C#' is the numeric chromosome ID.
+  2. 'a' and 'b' are the homolog names.
+  3. r# - the positions in the chromosome.
+
+## haplotypeFragments.N.txt
+
+Where 'N' is an index of the child used to create this file.
+
+Created by: hapmap.expand_definitions.py <br/>
+Source: haplotypeMap.txt <br/>
+Description: a reformatted haplotypeMap.txt, where every homolog fragment gets its own line.
+
 ## SNPdata_parent.txt
 
 This file goes through a few incarnations, the last of them being at the hands of hapmap.process_child.py (called from hapmap.install_4.sh). The last column is the "phase data", the values for which are defined in the script.
