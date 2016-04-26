@@ -135,8 +135,16 @@ Created by: hapmap.expand_definitions.py <br/>
 Source: haplotypeMap.txt <br/>
 Description: a reformatted haplotypeMap.txt, where every homolog fragment gets its own line.
 
-## SNPdata_parent.txt
+## SNPdata_parent.txt - from "one diploid" method hapmap creation
 
-This file goes through a few incarnations, the last of them being at the hands of hapmap.process_child.py (called from hapmap.install_4.sh). The last column is the "phase data", the values for which are defined in the script.
+Created by: goes through a few incarnations, the last of them being at the hands of hapmap.process_child.py (called from hapmap.install_4.sh). <br/>
+Source: putative_SNPs_v4.txt of the parent (called 'inputFile1') and SNP_CNV_v1.txt of the child (called 'inputFile2') <br/>
+Description: the final hapmap.
 
-Later processed by e.g. dataset_process_For_SNP_analysis.WGseq.py, where phasings of 10, 11 and 12 are thrown out, to leave only 0 and 1. 0 is 'a' and 1 is 'b'.
+The column format is the same as in putative_SNPs_v4, with the added last column of phasing data:
+
+* 0 - the left allele belongs to the A homolog (and the right to the B homolog).
+* 1 - the left allele belongs to the B homolog (and the left to the A homolog).
+* 10 - the child didn't contain a read at this position (perhaps due to a deletion).
+* 11 - this position didn't appear in any fragments defined in haplotypeFragments (perhaps the child was diploid at that position, just as the parent was).
+* 12 - the child's base call (the most frequent read) at this position didn't match any of the two parent's alleles (perhaps a novel mutation or error in sequencing).
