@@ -9,8 +9,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   2. Set the group of ‘users’ to _www (or whatever group Apache uses) with the command: ‘chown :_www users’.
   3. Add write permissions for the group with the command: ‘chmod g+w users’. 
 6. Similarly to the ‘users’ directory, set the group of the ‘bugtracker’ directory to _www and give it g+w permissions. Delete the bugs.txt file in that directory, if it exists.
-7. Do the same for the ‘completion_times.log’ file in the root ymap directory.
-8. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
+7. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
   1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) - 2.1.0
   2. [samtools](http://samtools.sourceforge.net) - 0.1.18
   3. [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - 7 (for GATK) and 6 (for FastQC and Picard tools)
