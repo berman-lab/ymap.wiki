@@ -5,9 +5,9 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 3. In httpd.conf set the DocumentRoot and Directory settings to point to Ymap’s directory.
 4. In php.ini, set the [date.timezone](http://php.net/manual/en/datetime.configuration.php#ini.date.timezone), otherwise there will be a lot of junk errors regarding it in Apache’s error log.
 5. In Ymap’s directory, create a ‘users’ directory.
-  1. Set the group of ‘users’ to _www (or whatever group Apache uses) with the command: ‘chown :_www users’.
-  2. Add write permissions for the group with the command: ‘chmod g+w users’.
-  3. Add your own user to the _www group with the command: ‘sudo dseditgroup -o edit -a your_username -t user _www’.
+  1. Add your own user to the _www group with the command: ‘sudo dseditgroup -o edit -a your_username -t user _www’.
+  2. Set the group of ‘users’ to _www (or whatever group Apache uses) with the command: ‘chown :_www users’.
+  3. Add write permissions for the group with the command: ‘chmod g+w users’. 
 6. Similarly to the ‘users’ directory, set the group of the ‘bugtracker’ directory to _www and give it g+w permissions. Delete the bugs.txt file in that directory, if it exists.
 7. Do the same for the ‘completion_times.log’ file in the root ymap directory.
 8. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
