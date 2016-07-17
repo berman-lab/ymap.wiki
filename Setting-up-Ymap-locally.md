@@ -13,7 +13,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) - 2.1.0
   2. [samtools](http://samtools.sourceforge.net) - 0.1.18
   3. [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - 7 (for GATK) and 6 (for FastQC and Picard tools)
-  4. [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - 0.10.1
+  4. [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - 0.10.1(http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.5.dmg)
     1. On Mac: note that the executable itself is under the /Contents/Resources/Java directory.
     2. On Mac: version 0.10.1 doesn’t have execute permissions on the fastqc executable, so make sure to chmod +x it.
   5. [GATK](https://www.broadinstitute.org/gatk/) - 2.8 - needs to be built from source (as old binaries are not available). Get the repo from github, check out the 2.8 tag, install ant, go to the GATK directory in the terminal, and run ‘ant clean dist’.
