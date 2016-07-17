@@ -18,7 +18,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
     2. On Mac: version 0.10.1 doesn’t have execute permissions on the fastqc executable, so make sure to chmod +x it.
   5. [GATK](https://www.broadinstitute.org/gatk/) - 2.8 - needs to be built from source (as old binaries are not available). Get the repo from github, check out the 2.8 tag, install ant, go to the GATK directory in the terminal, and run ‘ant clean dist’.
   6. [Picard tools](http://broadinstitute.github.io/picard/index.html) - 1.105 - needs to be built from source, AND requires Java 6. In the Picard directory, run: ant -Djava6.home=/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home  -lib lib/ant package-commands
-  7. [Seqtk](https://github.com/lh3/seqtk) version hash 08b3625 - run ‘make’ in the source code directory.
+  7. [Seqtk](https://github.com/lh3/seqtk) - version hash 08b3625 - run ‘make’ in the source code directory.
   8. [Numpy](http://www.numpy.org) - 1.8.0
   9. [PyPy](http://pypy.org) - 2.5 - optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
 9. Update [local_installed_programs.sh](https://github.com/berman-lab/ymap/wiki/local_installed_programs.sh) to point to the above software.
