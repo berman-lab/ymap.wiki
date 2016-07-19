@@ -16,11 +16,11 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   4. [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - [0.10.1](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.10.1.dmg)
     1. On Mac: note that the executable itself is under the /Contents/Resources/Java directory.
     2. On Mac: version 0.10.1 doesn’t have execute permissions on the fastqc executable, so make sure to chmod +x it.
-  5. [GATK](https://www.broadinstitute.org/gatk/) - 2.8 - needs to be built from source (as old binaries are not available). Get the repo from github, check out the 2.8 tag, install ant, go to the GATK directory in the terminal, and run ‘ant clean dist’.
-  6. [Picard tools](http://broadinstitute.github.io/picard/index.html) - 1.105 - needs to be built from source, AND requires Java 6. In the Picard directory, run: ant -Djava6.home=/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home  -lib lib/ant package-commands
+  5. [GATK](https://www.broadinstitute.org/gatk/) - 2.8 - needs to be built from source (as old binaries are not available). [Get the repo from github](https://github.com/broadgsa/gatk-protected/), check out the 2.8 tag ('git checkout 2.8'), install ant, go to the GATK directory in the terminal, and run 'ant clean dist'.
+  6. [Picard tools](http://broadinstitute.github.io/picard/index.html) - 1.105 - needs to be built from source, AND requires Java 6. The same protocol as with GATK - [clone the repo](https://github.com/broadinstitute/picard), checkout tag 1.105. In the Picard directory, run (make sure to substitute 1.6 JDK folder with the appropriate folder on your machine): ant -Djava6.home=/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home -lib lib/ant package-commands
   7. [Seqtk](https://github.com/lh3/seqtk) - version hash 08b3625 - run ‘make’ in the source code directory.
-  8. [Numpy](http://www.numpy.org) - 1.8.0
-  9. [PyPy](http://pypy.org) - 2.5 - optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
+  8. [Numpy](http://www.numpy.org) - [1.8.0](https://sourceforge.net/projects/numpy/files/NumPy/1.8.0/) (the URL is for the binary installers). Can be installed with pip: 'pip install numpy==1.8.0'.
+  9. [PyPy](http://pypy.org) - 2.5 (though later versions that implement Python 2.7 should work, too) - optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
 9. Create [local_installed_programs.sh](https://github.com/berman-lab/ymap/wiki/local_installed_programs.sh) to point to the above software and add running privileges (chmod +x). 
 10. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r10_chromosomes.fasta.gz).
   1. Reference genomes should have the chromosomes marked (the linked file is Assembly 21 with the chromosomes marked). We currently don't support Assemblies that come with hapmaps, so Assembly 22 won't work.
