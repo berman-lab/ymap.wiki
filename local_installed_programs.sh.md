@@ -11,17 +11,25 @@ Below is a sample for the file:
 	bowtie2Directory=$userProgramsLocation"bowtie2-2.1.0/";
 	picardDirectory=$userProgramsLocation"picard-1.105/dist/";
 	fastqcDirectory=$userProgramsLocation"FastQC.app/Contents/Resources/Java/";
-	gatkDirectory="/Users/bermanlab/dev/gatk-protected/dist/";
+	gatkDirectory=$userProgramsLocation"gatk-protected/dist/";
 	java7Directory="/Library/Java/JavaVirtualMachines/jdk1.7.0_71.jdk/Contents/Home/jre/bin/";
 	seqtkDirectory="/Users/bermanlab/dev/seqtk/";
 
-	samtools_exec=$userProgramsLocation"samtools-0.1.18/samtools"
-	matlab_exec="/Applications/MATLAB_R2014b.app/bin/matlab"
+	samtools_exec=$userProgramsLocation"samtools-0.1.18/samtools";
+	matlab_exec="/Applications/MATLAB_R2014b.app/bin/matlab";
 
 	# Can be used to run PyPy (or any other Python implementation) instead of
 	# CPython for sripts that support it:
 	python_exec="/usr/local/bin/pypy"
+	
+	# Can be used to run PyPy (or any other Python implementation) instead of
+	# CPython for sripts that support it (for example, scripts may require numpy,
+	# which PyPy doesn't necessarily have):
+	python_exec="/usr/local/bin/pypy";
 
+	# The Python executable that also has numpy 1.8.0 installed:
+	python_numpy_exec="/usr/bin/python";
+	
 Explanations for the variables:
 
 * `userProgramsLocation` - for convenience, it's best to install the local software into one directory.
