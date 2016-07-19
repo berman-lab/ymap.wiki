@@ -12,8 +12,8 @@ Below is a sample for the file:
 	picardDirectory=$userProgramsLocation"picard-1.105/dist/";
 	fastqcDirectory=$userProgramsLocation"FastQC.app/Contents/Resources/Java/";
 	gatkDirectory=$userProgramsLocation"gatk-protected/dist/";
+	seqtkDirectory=$userProgramsLocation"seqtk/";
 	java7Directory="/Library/Java/JavaVirtualMachines/jdk1.7.0_71.jdk/Contents/Home/jre/bin/";
-	seqtkDirectory="/Users/bermanlab/dev/seqtk/";
 
 	samtools_exec=$userProgramsLocation"samtools-0.1.18/samtools";
 	matlab_exec="/Applications/MATLAB_R2014b.app/bin/matlab";
