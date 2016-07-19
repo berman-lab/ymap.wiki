@@ -2,7 +2,9 @@ This is a configuration file used by many scripts in Ymap to run 3rd party progr
 
 This file must be named `local_installed_programs.sh` and should be put in Ymap's root. It should be readable and executable by Apache's user. It should not be version-controlled (although its template may be), to prevent pull headaches in the different environments we're running.
 
-Below is a sample for the file:
+If you want to use system-wide executables but don't know where they are, on *nix you can run 'which executable' and get the full path to the executable, which you can then use in this file.
+
+Below is a sample for the file (all variables are mandatory - make sure each fits matches your environment!):
 
 	#!/bin/bash
 
@@ -17,10 +19,6 @@ Below is a sample for the file:
 
 	samtools_exec=$userProgramsLocation"samtools-0.1.18/samtools";
 	matlab_exec="/Applications/MATLAB_R2014b.app/bin/matlab";
-
-	# Can be used to run PyPy (or any other Python implementation) instead of
-	# CPython for sripts that support it:
-	python_exec="/usr/local/bin/pypy"
 	
 	# Can be used to run PyPy (or any other Python implementation) instead of
 	# CPython for sripts that support it (for example, scripts may require numpy,
