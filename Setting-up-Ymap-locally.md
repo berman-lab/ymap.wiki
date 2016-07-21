@@ -2,14 +2,14 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 
 1. Install and set up Apache. Run Apache with the basic configuration to make sure it works with [http://localhost/](http://localhost/). (On Mac, steps 1-3 are documented [here](http://jason.pureconcepts.net/2014/11/install-apache-php-mysql-mac-os-x-yosemite/) for Yosemite and [here](http://jason.pureconcepts.net/2012/10/install-apache-php-mysql-mac-os-x/) for previous versions.)
 2. Set up the PHP plugin for Apache. Test it with (for example) the phpinfo() call.
-3. In httpd.conf set the DocumentRoot and Directory settings to point to Ymap’s directory.
+3. In httpd.conf set the DocumentRoot and Directory settings to point to Ymap’s directory (or otherwise point to Ymap's folder, for example with virtual hosts).
 4. In php.ini, set the [date.timezone](http://php.net/manual/en/datetime.configuration.php#ini.date.timezone), otherwise there will be a lot of junk errors regarding it in Apache’s error log.
 5. In Ymap’s directory, create a ‘users’ directory.
   1. Add your own user to the _www group with the command: ‘sudo dseditgroup -o edit -a your_username -t user _www’.
   2. Set the group of ‘users’ to _www (or whatever group Apache uses) with the command: ‘chown :_www users’.
-  3. Add write permissions for the group with the command: ‘chmod g+w users’. 
-6. Similarly to the ‘users’ directory, set the group of the ‘bugtracker’ directory to _www and give it g+w permissions. Delete the bugs.txt file in that directory, if it exists.
-7. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
+  3. Add write permissions for the group with the command: ‘chmod g+w users’.
+  4. Optional - within 'users' there may be a special user, 'default', the data in which is shared among all other users. This is useful, for example, in setting up reference genomes for all system users. If you use this option, make sure it has the same permissions as the the 'users' parent folder.
+6. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
   1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) - [2.1.0](https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.1.0/)
   2. [samtools](http://samtools.sourceforge.net) - [0.1.18](https://sourceforge.net/projects/samtools/files/samtools/0.1.18/) (the linked file is a source distribution, needs to be compiled)
   3. [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - 7 (for GATK) and 6 (for FastQC and Picard tools)
@@ -24,9 +24,9 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   10. [PyPy](http://pypy.org) - 2.5 (though later versions that implement Python 2.7 should work, too) - optional, will considerably speed up most Python scripts.
   11. Matlab - 2014b, but later versions should work as well. An issue was observed on Mac where Apache required write permissions to /Users/user_that_runs_ymap/.matlab, so you may need to run 'chmod -R a+w' on it (or otherwise give Apache access).
   12. Make sure that all of the above executables can actually be executed by Apache. One way of doing this is to recursively set a+rx on the application folders (if you installed everything into a single folder, you can just run 'chmod -R a+rx path/to/software'). Apart from FastQC, PyPy was also known to exhibit permission issues on Mac.
-9. Create [local_installed_programs.sh](https://github.com/berman-lab/ymap/wiki/local_installed_programs.sh) to point to the above software and add running privileges (chmod +x).
-10. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r10_chromosomes.fasta.gz).
-  1. Reference genomes should have the chromosomes marked (the linked file is Assembly 21 with the chromosomes marked). We currently don't support Assemblies that come with hapmaps, so Assembly 22 won't work.
-  2. Deselect the mtDNA from the chromosomes to process, otherwise it will cause errors down the line.
+7. Create [local_installed_programs.sh](https://github.com/berman-lab/ymap/wiki/local_installed_programs.sh) to point to the above software and add running privileges (chmod +x).
+8. Install a reference genome - for example, [the most latest version](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_A21_current_chromosomes.fasta.gz) of Candida albicans, Assembly 21.
+  1. Reference genomes should only contain one haplotype. While you can upload a FASTA with both haplotypes (as is the case with Assembly 22), make sure to deselect one of the haplotypes during the installation process.
+  2. Deselect the mtDNA from the chromosomes to process (and other chromosomes of length <= 50,000), otherwise it will cause errors down the line.
 
 Browse to [http://localhost/index.php](http://localhost/index.php) to use Ymap.
