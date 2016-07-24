@@ -4,5 +4,4 @@ The config.sh file hold configuration flags for Ymap. It should sit in the root 
 	cores=4
 
 	# If debug mode is turned on, intermediate files in analysis will be kept:
-	debug=1
-
+	debug=0
