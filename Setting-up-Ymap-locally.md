@@ -25,7 +25,8 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   11. Matlab - 2014b, but later versions should work as well. An issue was observed on Mac where Apache required write permissions to /Users/user_that_runs_ymap/.matlab, so you may need to run 'chmod -R a+w' on it (or otherwise give Apache access).
   12. Make sure that all of the above executables can actually be executed by Apache. One way of doing this is to recursively set a+rx on the application folders (if you installed everything into a single folder, you can just run 'chmod -R a+rx path/to/software'). Apart from FastQC, PyPy was also known to exhibit permission issues on Mac.
 7. Create [local_installed_programs.sh](https://github.com/berman-lab/ymap/wiki/local_installed_programs.sh) to point to the above software and add running privileges (chmod +x).
-8. Install a reference genome - for example, [the most latest version](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_A21_current_chromosomes.fasta.gz) of Candida albicans, Assembly 21.
+8. Create [config.sh](https://github.com/berman-lab/ymap/wiki/config.sh) for configuring Ymap and also give it running privileges.
+9. Install a reference genome - for example, [the latest version](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_A21_current_chromosomes.fasta.gz) of Candida albicans, Assembly 21.
   1. Reference genomes should only contain one haplotype. While you can upload a FASTA with both haplotypes (as is the case with Assembly 22), make sure to deselect one of the haplotypes during the installation process.
   2. Deselect the mtDNA from the chromosomes to process (and other chromosomes of length <= 50,000), otherwise it will cause errors down the line.
 
