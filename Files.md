@@ -23,7 +23,7 @@ processing time is set to be up to 6 hours except for SnpCgh microarray which is
    * If the user inserted bam file - the it's created by scripts_seqModules/bam2sam.sh (the original bam file and the .bai file is deleted)
    *  
 6. **data_r1.b.fastq, data_r2.b.fastq, data_r2.c.fastq** - temp files created by scripts_seqModules/sam2fastq.sh when converting sam files to fastq (these files are deleted by scripts_seqModules/sam2fastq.sh)
-7. **data_r1.fastq, data_r2.fastq** - final files created by scripts_seqModules/sam2fastq.sh
+7. **data_r1.fastq, data_r2.fastq** - final files created by scripts_seqModules/sam2fastq.sh when converting sam file to paired-FASTQ files
 
 ## Files created during Whole Genome NGS - Paired end read (including intermediate files that my be deleted during the process) ##
 In addition to the files that are created in single end read:
