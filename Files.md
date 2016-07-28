@@ -12,4 +12,4 @@
 
 ## Files created during Whole Genome NGS - Paired end read (including intermediate files) ##
 in addition to the files that are created in single end read:
-3. **upload_size_2.txt** - saves the size of the second uploaded file (in bytes)
+1. **upload_size_2.txt** - saves the size of the second uploaded file (in bytes)
