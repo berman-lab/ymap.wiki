@@ -7,5 +7,5 @@
 
 ## Files created during Whole Genome NGS - Single end read ##
 1. **parent.txt** - used to save the name of the directory of the project
-2 ** dataType.txt** -  used to
+2. **dataType.txt** -  used to
 
