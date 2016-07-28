@@ -1,7 +1,7 @@
 ## General files that are created during processing ##
 
 processing time is set to be up to 6 hours except for SnpCgh microarray which is limited to 1 hour of processing
-note: the original uploaded file and the files inside it (in case of an archive) is deleted by process_input_files.php
+\nnote: the original uploaded file and the files inside it (in case of an archive) is deleted by process_input_files.php
 
 1. **process_log.text** - log file for the project processing.
 2. **working.txt** - generated at the start of processing contain the processing start timestamp, used to indicate front end that the installation still running.
