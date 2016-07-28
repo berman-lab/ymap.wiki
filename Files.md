@@ -9,6 +9,7 @@
 1. **parent.txt** - used to save the name of the directory of the project
 2. **dataType.txt** -  used to
 3. **upload_size_1.txt** - saves the size (in bytes) of the uploaded file
+4. **error.txt** - will be created in case an error occurred during installation
 
 ## Files created during Whole Genome NGS - Paired end read (including intermediate files) ##
 In addition to the files that are created in single end read:
