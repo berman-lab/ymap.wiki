@@ -11,7 +11,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   4. Optional - within 'users' there may be a special user, 'default', the data in which is shared among all other users. This is useful, for example, in setting up reference genomes for all system users. If you use this option, make sure it has the same permissions as the the 'users' parent folder.
 6. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
   1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) - [2.1.0](https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.1.0/)
-  2. [samtools](http://samtools.sourceforge.net) - [0.1.18](https://sourceforge.net/projects/samtools/files/samtools/0.1.18/) (the linked file is a source distribution, needs to be compiled)
+  2. [samtools](http://samtools.sourceforge.net) - [1.3.1](https://sourceforge.net/projects/samtools/files/samtools/1.3.1/) (the linked file is a source distribution, needs to be compiled)
   3. [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - 7 (for GATK) and 6 (for FastQC and Picard tools)
   4. [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - [0.10.1](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.10.1.dmg)
     1. On Mac: note that the executable itself is under the /Contents/Resources/Java directory.
