@@ -24,7 +24,7 @@ note: the original uploaded file and the files inside it (in case of an archive)
 2. **dataType.txt** -  contains number to describe the data type uploaded:
     *  SnpCgh microarray - 1:0
 3. **upload_size_1.txt** - saves the size (in bytes) of the uploaded file
-4. **datafiles.txt** - contains the name of the datafiles to work on.
+4. **datafiles.txt** - contains the name of the datafiles to work on (if a Gareth's pileup format file was uploaded then the file will contain null1 and null2) 
 5. **data.sam** - the sam file created from the user input 
    * If the user inserted bam file - it's created by scripts_seqModules/bam2sam.sh (the original bam file and the .bai file is deleted)
    *  
