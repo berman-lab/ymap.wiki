@@ -18,6 +18,8 @@ note: the original uploaded file and the files inside it (in case of an archive)
    * Error : Unknown file type as input.\nUpload FASTQ, or ZIP or GZ archives containing a FASTQ file.
 7. **zipTemp.txt** - contain the output of the unzip of zip files uploaded
 8. **gzTemp.txt** - containt the output of the gzip (unpacking) of the files uploaded 
+9. **ploidy.txt** - first line ploidy of the experiment, second line baseline ploidy, (created by project.create_server.php)
+10. **name.txt**  - contains the name of the project (created by project.create_server.php)
 
 ## Files created during Whole Genome NGS - Single end read (including intermediate files that my be deleted during the process) ##
 1. **parent.txt** - used to save the name of the directory of the project
