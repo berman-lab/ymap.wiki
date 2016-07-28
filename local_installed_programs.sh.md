@@ -17,7 +17,7 @@ Below is a sample for the file (all variables are mandatory - make sure each fit
 	seqtkDirectory=$userProgramsLocation"seqtk/";
 	java7Directory="/Library/Java/JavaVirtualMachines/jdk1.7.0_71.jdk/Contents/Home/jre/bin/";
 
-	samtools_exec=$userProgramsLocation"samtools-0.1.18/samtools";
+	samtools_exec=$userProgramsLocation"samtools-1.3.1/samtools";
 	matlab_exec="/Applications/MATLAB_R2014b.app/bin/matlab";
 	
 	# Can be used to run PyPy (or any other Python implementation) instead of
