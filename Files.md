@@ -21,7 +21,13 @@ note: the original uploaded file and the files inside it (in case of an archive)
 9. **ploidy.txt** - first line ploidy of the experiment, second line baseline ploidy, (created by project.create_server.php)
 10. **name.txt**  - contains the name of the project (created by project.create_server.php).
 11. **parent.txt** - contains the parental strain of the project (created by project.create_server.php).
-12. **dataType.txt** - 
+12. **dataType.txt** - contains the code for the datatype (created by project.create_server.php):
+    * 0  = SnpCghArray
+    * 1:0 = WGseq single end read _or_ 1:1 =  WGseq Paired end read
+    * 2:0 = ddRADseq single end read _or_ 2:1 =  ddRADseq Paired end read
+    * 3:0 = RNAseq single end read _or_ 3:1 =  RNAseq Paired end read
+    * 4:0 = IonExpress-seq single end read _or_ 4:1 =  IonExpress-seq Paired end read
+
 13. **dataBiases.txt** - 
 
 ## Files created during Whole Genome NGS - Single end read (including intermediate files that my be deleted during the process) ##
