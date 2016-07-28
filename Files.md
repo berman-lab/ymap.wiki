@@ -5,7 +5,11 @@
 3. **working_done.txt** - when the installation is done the file working.txt changes name to working_done.txt
 4. **condensed_log.txt** - condensed process log contains.
 
-## Files created during Whole Genome NGS - Single end read ##
+## Files created during Whole Genome NGS - Single end read (including intermediate files) ##
 1. **parent.txt** - used to save the name of the directory of the project
 2. **dataType.txt** -  used to
+3. **upload_size_1.txt** - saves the size (in bytes) of the uploaded file
 
+## Files created during Whole Genome NGS - Paired end read (including intermediate files) ##
+in addition to the files that are created in single end read:
+3. **upload_size_2.txt** - saves the size of the second uploaded file (in bytes)
