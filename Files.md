@@ -30,6 +30,8 @@ note: the original uploaded file and the files inside it (in case of an archive)
    *  
 6. **data_r1.b.fastq, data_r2.b.fastq, data_r2.c.fastq** - temp files created by scripts_seqModules/sam2fastq.sh when converting sam files to fastq (these files are deleted by scripts_seqModules/sam2fastq.sh)
 7. **data_r1.fastq, data_r2.fastq** - final files created by scripts_seqModules/sam2fastq.sh when converting sam file to paired-FASTQ files
+8. **SNP_CNV_v1.txt** - created by scripts_seqModules/Gareth2pileups.sh in order to convert the uploaded tab-delimited text data to pileup formats used in the pipeline, during the processing the file temp_dir/temp.SNP_CNV_v1.txt is created and deleted
+9. **putative_SNPs_v4.txt** - created by scripts_seqModules/Gareth2pileups.sh in order to convert the uploaded tab-delimited text data to pileup formats used in the pipeline, during the processing the file temp_dir/temp.putative_SNPs_v4.txt is created and deleted
 
 ## Files created during Whole Genome NGS - Paired end read (including intermediate files that my be deleted during the process) ##
 In addition to the files that are created in single end read:
