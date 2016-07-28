@@ -9,9 +9,13 @@ note: the original uploaded file and the files inside it (in case of an archive)
 3. **working_done.txt** - when the installation is done the file working.txt changes name to working_done.txt
 4. **condensed_log.txt** - condensed process log contains process levels to be displayed in the UI during processing
 5. **completed.txt** - created when processing is done, contain the timestamp of when the processing was done.
-6. **error.txt** - will be created in case an error occurred during processing. contain the following errors:
+6. **error.txt** - will be created in case an error occurred during processing. 
+
+   can contain the following errors:
    * Error : FASTA file uploaded as input. Upload FASTQ, or ZIP or GZ archives.
-   * 
+   * Error : Archive contained a file with no extension and the file type could not be determined.\nUpload FASTQ, or ZIP or GZ archives containing a FASTQ file.
+   * Error : File had no extension and the file type could not be determined.\nUpload FASTQ, or ZIP or GZ archives containing a FASTQ file.
+   * Error : Unknown file type as input.\nUpload FASTQ, or ZIP or GZ archives containing a FASTQ file.
 7. **zipTemp.txt** - contain the output of the unzip of zip files uploaded
 8. **gzTemp.txt** - containt the output of the gzip (unpacking) of the files uploaded 
 
