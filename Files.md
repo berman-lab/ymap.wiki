@@ -8,7 +8,7 @@ processing time is set to be up to 6 hours except for SnpCgh microarray which is
 4. **condensed_log.txt** - condensed process log contains process levels to be displayed in the UI during processing
 5. **completed.txt** - created when processing is done, contain the timestamp of when the processing was done.
 6. **error.txt** - will be created in case an error occurred during processing. 
-   example of errors:
+   \nexample of errors:
    * 
 7. **zipTemp.txt** - contain the output of the unzip of zip files uploaded
 8. **gzTemp.txt** - containt the output of the gzip (unpacking) of the files uploaded 
