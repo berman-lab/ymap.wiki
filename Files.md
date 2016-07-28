@@ -10,7 +10,7 @@ processing time is set to be up to 6 hours except for SnpCgh microarray which is
 ## Files created during Whole Genome NGS - Single end read (including intermediate files) ##
 1. **parent.txt** - used to save the name of the directory of the project
 2. **dataType.txt** -  contains number to describe the data type uploaded:
-  i. 0 - SnpCgh microarray
+    *  SnpCgh microarray 
 3. **upload_size_1.txt** - saves the size (in bytes) of the uploaded file
 4. **error.txt** - will be created in case an error occurred during installation
 
