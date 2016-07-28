@@ -1,7 +1,8 @@
 ## General files that are created during processing ##
 
 processing time is set to be up to 6 hours except for SnpCgh microarray which is limited to 1 hour of processing
-\nnote: the original uploaded file and the files inside it (in case of an archive) is deleted by process_input_files.php
+
+note: the original uploaded file and the files inside it (in case of an archive) is deleted by process_input_files.php
 
 1. **process_log.text** - log file for the project processing.
 2. **working.txt** - generated at the start of processing contain the processing start timestamp, used to indicate front end that the installation still running.
@@ -21,7 +22,7 @@ processing time is set to be up to 6 hours except for SnpCgh microarray which is
 3. **upload_size_1.txt** - saves the size (in bytes) of the uploaded file
 4. **datafiles.txt** - contains the name of the datafiles to work on.
 5. **data.sam** - the sam file created from the user input 
-   * If the user inserted bam file - the it's created by scripts_seqModules/bam2sam.sh (the original bam file and the .bai file is deleted)
+   * If the user inserted bam file - it's created by scripts_seqModules/bam2sam.sh (the original bam file and the .bai file is deleted)
    *  
 6. **data_r1.b.fastq, data_r2.b.fastq, data_r2.c.fastq** - temp files created by scripts_seqModules/sam2fastq.sh when converting sam files to fastq (these files are deleted by scripts_seqModules/sam2fastq.sh)
 7. **data_r1.fastq, data_r2.fastq** - final files created by scripts_seqModules/sam2fastq.sh when converting sam file to paired-FASTQ files
