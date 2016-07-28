@@ -1,5 +1,7 @@
 ## General files that are created during processing ##
 
+processing time is set to be up to 6 hours except for SnpCgh microarray which is limited to 1 hour of processing
+
 1. **process_log.text** - log file for the project processing.
 2. **working.txt** - generated at the start of installation contain time stamp of starting installation time, used to indicate front end that the installation still running.
 3. **working_done.txt** - when the installation is done the file working.txt changes name to working_done.txt
@@ -7,7 +9,8 @@
 
 ## Files created during Whole Genome NGS - Single end read (including intermediate files) ##
 1. **parent.txt** - used to save the name of the directory of the project
-2. **dataType.txt** -  used to
+2. **dataType.txt** -  contains number to describe the data type uploaded:
+  i. 0 - SnpCgh microarray
 3. **upload_size_1.txt** - saves the size (in bytes) of the uploaded file
 4. **error.txt** - will be created in case an error occurred during installation
 
