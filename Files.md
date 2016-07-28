@@ -13,14 +13,17 @@ processing time is set to be up to 6 hours except for SnpCgh microarray which is
 7. **zipTemp.txt** - contain the output of the unzip of zip files uploaded
 8. **gzTemp.txt** - containt the output of the gzip (unpacking) of the files uploaded 
 
-## Files created during Whole Genome NGS - Single end read (including intermediate files) ##
+## Files created during Whole Genome NGS - Single end read (including intermediate files that my be deleted during the process) ##
 1. **parent.txt** - used to save the name of the directory of the project
 2. **dataType.txt** -  contains number to describe the data type uploaded:
     *  SnpCgh microarray - 1:0
 3. **upload_size_1.txt** - saves the size (in bytes) of the uploaded file
 4. **datafiles.txt** - contains the name of the datafiles to work on.
+5. **data.sam** - the sam file created from the user input 
+   * If the user inserted bam file - the it's created by scripts_seqModules/bam2sam.sh (the original bam file and the .bai file is deleted)
+   *  
 
-## Files created during Whole Genome NGS - Paired end read (including intermediate files) ##
+## Files created during Whole Genome NGS - Paired end read (including intermediate files that my be deleted during the process) ##
 In addition to the files that are created in single end read:
 
 1. **upload_size_2.txt** - saves the size of the second uploaded file (in bytes)
