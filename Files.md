@@ -39,13 +39,7 @@ note: the original uploaded file and the files inside it (in case of an archive)
 16 **genome.txt** - (created by project.create_server.php) 
      *1st line : (String) genome name.
      *2nd line : (String) hapmap name. (appears only if a hapmap was chosen)
-17. **manualLOH.txt (not active)** - (can be created by project.create_server.php) - if created contains manual LOH annotation information. format: one entry per pline...  if input was provided,  tab-delimited channels.
-* chrID
-* startbp
-* endbp
-* R
-* G
-* B
+17. **manualLOH.txt (not active)** - (can be created by project.create_server.php) - if created contains manual LOH annotation information. format: one entry per pline...  if input was provided,  tab-delimited channels (chrID,startbp,endbp,R,G,B)
 
 ## Files created during Whole Genome NGS - Single end read (including intermediate files that my be deleted during the process) ##
 1. **parent.txt** - used to save the name of the directory of the project
