@@ -28,7 +28,13 @@ note: the original uploaded file and the files inside it (in case of an archive)
     * 3:0 = RNAseq single end read _or_ 3:1 =  RNAseq Paired end read
     * 4:0 = IonExpress-seq single end read _or_ 4:1 =  IonExpress-seq Paired end read
 
-13. **dataBiases.txt** - 
+13. **dataBiases.txt** - contains data biases based on sequencing technology (created by project.create_server.php). each row is TRUE or FALSE based on the bias. the following biases are available for each sequencing (ordered in the order they appear in the file)
+    * SnpCghArray - GC-content bias, chromosome-end bias.
+    * WGseq - GC-content bias, chromosome-end bias.
+    * ddRADseq - fragment-length bias, GC-content bias, chromosome-end bias.
+    * RNAseq - ORF-length bias, GC-content bias, chromosome-end bias.
+    * IonExpress-seq - GC-content bias, chromosome-end bias.
+14. 
 
 ## Files created during Whole Genome NGS - Single end read (including intermediate files that my be deleted during the process) ##
 1. **parent.txt** - used to save the name of the directory of the project
