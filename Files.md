@@ -34,7 +34,7 @@ note: the original uploaded file and the files inside it (in case of an archive)
     * ddRADseq - fragment-length bias, GC-content bias, chromosome-end bias.
     * RNAseq - ORF-length bias, GC-content bias, chromosome-end bias.
     * IonExpress-seq - GC-content bias, chromosome-end bias.
-14. **restrictionEnzymes.txt** - (created by project.create_server.php) created only for ddRADseq contain the name of restriction enzymes.
+14. **restrictionEnzymes.txt** - (created by project.create_server.php) created only for ddRADseq contain the name of restriction enzymes. (currently only MfeI_MboI)
 
 ## Files created during Whole Genome NGS - Single end read (including intermediate files that my be deleted during the process) ##
 1. **parent.txt** - used to save the name of the directory of the project
