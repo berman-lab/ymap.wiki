@@ -1,4 +1,4 @@
-## General files that are created during processing ##
+## General files that are created during processing (datasets) ##
 
 processing time is set to be up to 6 hours except for SnpCgh microarray which is limited to 1 hour of processing
 
@@ -40,6 +40,7 @@ note: the original uploaded file and the files inside it (in case of an archive)
      *1st line : (String) genome name.
      *2nd line : (String) hapmap name. (appears only if a hapmap was chosen)
 17. **manualLOH.txt (not active)** - (can be created by project.create_server.php) - if created contains manual LOH annotation information. format: one entry per pline...  if input was provided,  tab-delimited channels (chrID,startbp,endbp,R,G,B)
+18. **datafile_<index>.<ext>** - created by process_input_files.php when called during the installation process, saves the final data that was received from the user (all other data is deleted) ext can be fastq,xls,txt, or none to signify problem
 
 ## Files created during Whole Genome NGS - Single end read (including intermediate files that my be deleted during the process) ##
 1. **parent.txt** - used to save the name of the directory of the project
