@@ -48,8 +48,7 @@ note: the original uploaded file and the files inside it (in case of an archive)
 3. **upload_size_1.txt** - saves the size (in bytes) of the uploaded file
 4. **datafiles.txt** - contains the name of the datafiles to work on (if a Gareth's pileup format file was uploaded then the file will contain null1 and null2) 
 5. **data.sam** - the sam file created from the user input 
-   * If the user inserted bam file - it's created by scripts_seqModules/bam2sam.sh (the original bam file and the .bai file is deleted)
-   *  
+   * If the user inserted bam file - it's created by scripts_seqModules/bam2sam.sh (the original bam file and the .bai file are deleted)
 6. **data_r1.b.fastq, data_r2.b.fastq, data_r2.c.fastq** - temp files created by scripts_seqModules/sam2fastq.sh when converting sam files to fastq (these files are deleted by scripts_seqModules/sam2fastq.sh)
 7. **data_r1.fastq, data_r2.fastq** - final files created by scripts_seqModules/sam2fastq.sh when converting sam file to paired-FASTQ files
 8. **SNP_CNV_v1.txt** - created by scripts_seqModules/Gareth2pileups.sh in order to convert the uploaded tab-delimited text data to pileup formats used in the pipeline, during the processing the file temp_dir/temp.SNP_CNV_v1.txt is created and deleted
