@@ -52,6 +52,6 @@ In addition to the files that are created in single end read:
 ## Quota System files ##
 
 
-1. globalquota.txt - should be in the users folder, contain only one number which specifies the global quota for all users
-2. quota.txt - if located inside a user folder, then this sets a personal quota for the user.
-3. totalSize.txt - created by the quota system for each project/genome/hapmap and saves the total size of the entire project (to avoid calculating the size by the server each time).
+1. **globalquota.txt** - should be in the users folder, contain only one number which specifies the global quota for all users
+2. **quota.txt** - if located inside a user folder, then this sets a personal quota for the user.
+3. **totalSize.txt** - created by the quota system for each project/genome/hapmap and saves the total size of the entire project (to avoid calculating the size by the server each time).
