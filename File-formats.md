@@ -27,6 +27,29 @@ The 'data' columns contain a cell of bins. Each bin contains a matrix of allelic
 
 So, for example, chr_SNPdata{3,2}{10}(5) is the 5-th unphased allelic ratio in the 10-th bin of the 3-rd chromosome. The base pair position of this SNP is stored in chr_SNPdata{3,4}{10}(5).
 
+## dataType.txt
+
+Created by: project.create_server.php <br/>
+Source: user input <br/>
+Description: part of the dataset description - dataset type (whole genome, ddRAD, etc.) and the read type (single or paired).
+
+Format: "dataset_type:read_type"
+
+Dataset types (defined in project.create_window.php):
+
+* 0 - SNP CGH Array
+* 1 - Whole-genome sequencing
+* 2 - ddRADseq
+* 3 - RNAseq
+* 4 - IonExpress seq
+
+Read types (defined in project.create_window.php):
+
+* 0 - single end
+* 1 - paired end
+* 2 - BAM/SAM
+* 3 - TXT file
+
 ## dataBiases.txt
 
 The file consists of N lines, a boolean ('True' or 'False') on each line. Biases may be different for different sequencing technologies.
@@ -144,7 +167,7 @@ Description: the final hapmap.
 The column format is the same as in putative_SNPs_v4, with the added last column of phasing data:
 
 * 0 - the left allele belongs to the A homolog (and the right to the B homolog).
-* 1 - the left allele belongs to the B homolog (and the left to the A homolog).
+* 1 - the left allele belongs to the B homolog (and the right to the A homolog).
 * 10 - the child didn't contain a read at this position (perhaps due to a deletion).
 * 11 - this position didn't appear in any fragments defined in haplotypeFragments (perhaps the child was diploid at that position, just as the parent was).
 * 12 - the child's base call (the most frequent read) at this position didn't match any of the two parent's alleles (perhaps a novel mutation or error in sequencing).
