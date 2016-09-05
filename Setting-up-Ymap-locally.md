@@ -1,7 +1,7 @@
 Ymap should work on any *nix environment. It may work on Windows, though it was not tested. The biggest problem seems to be samtools (which are no cross platform), but that perhaps can be [solved with Cygwin](http://azaleasays.com/2014/09/29/install-samtools-in-cygwin/).
 
 1. Install and set up Apache. Run Apache with the basic configuration to make sure it works with [http://localhost/](http://localhost/). (On Mac, steps 1-3 are documented [here](http://jason.pureconcepts.net/2014/11/install-apache-php-mysql-mac-os-x-yosemite/) for Yosemite and [here](http://jason.pureconcepts.net/2012/10/install-apache-php-mysql-mac-os-x/) for previous versions.)
-2. Set up the PHP plugin for Apache. Test it with (for example) the phpinfo() call.
+2. Set up the PHP plugin for Apache. Test it with (for example) the phpinfo() call. and install [php-GD](http://php.net/manual/en/image.installation.php)
 3. In httpd.conf set the DocumentRoot and Directory settings to point to Ymap’s directory (or otherwise point to Ymap's folder, for example with virtual hosts).
 4. In php.ini, set the [date.timezone](http://php.net/manual/en/datetime.configuration.php#ini.date.timezone), otherwise there will be a lot of junk errors regarding it in Apache’s error log.
 5. In Ymap’s directory, create a ‘users’ directory.
