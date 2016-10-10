@@ -2,5 +2,29 @@ The ChARM_v4.m file in WGSeq and RADseq is initiated by processing2.m during dat
 The algorithm is an implementation of the algorithm as descirbed in the article [Accurate detection of aneuploidies in array CGH and gene expression microarray data.](https://www.ncbi.nlm.nih.gov/pubmed/15284100)  
 with multiple changes.
 
+The algorithm use the following default values:
+`-
+% default values from ChARMRunner.java.   Values in brackets represent values chosen for Seq data.
+median_window_width   = 9;		% Median filter window size.        [9]
+smooth_window_width   = 9;		% Smoothing filter window size.     [9]
+smooth_gaussian_sigma = 4;		% Sigma factor for Gaussian-kernal smoothing.
+
+adjacent_dist         = 2;		% The minimum index (in genes) between any two initial edge estimates from filtering stage.
+init_snr              = 0.5;		% Edge removal SNR criteria BEFORE edge convergence.
+max_snr               = 0.75;		% Edge removal SNR criteria AFTER edge convergence.
+percent_edges         = 0.2;		% The number of initial edge estimates reported from filtering stage: num_estimates = percent_edges*chromosome_length.
+num_permutations      = 20;		% Number of permutations required for mean permutation test (with Gaussian approximation). [200]
+merge_snr_thresh      = 1.5;		% (?)
+
+% default values from Edge.java
+max_ROI               = 20;		% The maximum allowable radius of influence (i.e. the number of genes on either side of an edge that influence edge placement). [20]
+percent_window_size   = 0.5;		% The radius of influence is determined as follows: min(percent_window_size*window_size,max_ROI).
+start_likelihood      = -1000000;	% Starting likelihood value for EM iterations.
+min_window            = 2;		% Minimum allowable window size (windows smaller than this are discarded during EM iterations).
+
+edge_nearness_limit   = 2;		% Edge pairs closer than this are converted to a single edge.
+SNR_threshold         = 4;		% Signal to Noise threshold for identifying side windows as the same.`
+
 ## Detailed explanation of the steps in ChARM algorithm:
-1. 
+1. Loading CNVplot2 variable from Common_CNV.mat that was created by processing1.m (in CNV_v6_6.m), the variable contains a cell for each chromosome. each chromosome cell contains a vector in the length of the number of bins in that chromosome where each value is the average read count for the current bin divided by the median read count across all of the bins taking into account the biases if a bias was chosen.
+2. 
