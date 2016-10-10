@@ -75,13 +75,15 @@ _instead the following steps are been done:_ (edge means suspected breakpoints)
       + **Converting edge pairs that are too close into single edges** - if there are edges with 1 bin space between them then they will be converted to one by saving only the higher edge position. (unless it is the first edge, if so the higher edge will be removed)
       + **med_delta calculation** - running over all of the edges inner edges (meaning not the first and the last) and finding for each edge the median of it's adjacent windows (the adjacent windows are defined by the next and previous edges) then save the difference into a variable named `med_delta` (where each edge has a cell)
 then _the first value in `med_delta` is been overwrite with 1000 (extremely large value)_ and a 1000 value is also been added at the end.
-      + **Removing edges** - 
-these 3 steps are done in a until we passed over all of the edges. 
+      + **Removing edges** - sorting `med_delta` by size (lower first) and then removing the current edge if the delta between it's windows is lower then 0.25 (which translate to lower the 25% more then the median across all of the chromosomes) this is been done in a loop to allow multiple removals if number of edges are below the thresold.
+these 3 steps are done in a until we passed over all of the edges for each chromosome. 
 8. **Drawing final temp figure** - drawing a figure with the base CNV and blue lines for each of the edges
 
 **Window significance analysis** -  _this step is described in the article but it's not implemented_.
 
-9. Finally - saving `segmental_aneuploidy` variable which contain for each chromosome the location of the break in precentages.
+9. Finally - saving to common_ChARM.mat `segmental_aneuploidy` variable which contain for each chromosome the location of the break in precentages.
+
+These data is later been loaded by processing4.m when creating the figures of CNV and SNP and there segments with the same rounded ploidy (0.5 is rounded to 1) are merged also and that is the final segmentation.
 
 
 
