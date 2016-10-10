@@ -76,9 +76,12 @@ _instead the following steps are been done:_ (edge means suspected breakpoints)
       + **med_delta calculation** - running over all of the edges inner edges (meaning not the first and the last) and finding for each edge the median of it's adjacent windows (the adjacent windows are defined by the next and previous edges) then save the difference into a variable named `med_delta` (where each edge has a cell)
 then _the first value in `med_delta` is been overwrite with 1000 (extremely large value)_ and a 1000 value is also been added at the end.
       + **Removing edges** - 
+these 3 steps are done in a until we passed over all of the edges. 
 8. **Drawing final temp figure** - drawing a figure with the base CNV and blue lines for each of the edges
 
 **Window significance analysis** -  _this step is described in the article but it's not implemented_.
+
+9. Finally - saving `segmental_aneuploidy` variable which contain for each chromosome the location of the break in precentages.
 
 
 
