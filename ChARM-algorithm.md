@@ -71,9 +71,10 @@ the local minimum and maximum for each chromosome is been saved to a variable na
 * fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing   
 
 6. **Expectation-Maximization Edge-Placement Algorithm** - preformed as described in the article, _according to the article this part should do number of iterations, but currently only one iteration is been done _  
-7. **Window Similarity test** - According to the article this step should be done by calculating SNR and determining SNR threshold that will change after number of iterations until convergence. the current implementation calculate the SNR and doesn't include the convergence code. instead the following steps are been done: (edge means suspected breakpoints)
+7. **Window Similarity test** - According to the article this step should be done by calculating SNR and determining SNR threshold that will change after number of iterations until convergence. the current implementation calculate the SNR and doesn't include the convergence code.  
+_instead the following steps are been done:_ (edge means suspected breakpoints)
 * **Converting edge pairs that are too close into single edges** - if there are edges with 1 bin space between them then they will be converted to one by saving only the higher edge position. (unless it is the first edge, if so the higher edge will be removed)
-* **med_delta calculation** -  
+* **med_delta calculation** - running over all of the edges inner edges (meaning not the first and the last) and finding for each edge the median of it's adjacent windows (the adjacent windows are defined by the next and previous edges) then save the difference into a variable named
 
 **Window significance analysis** -  _this step is described in the article but it's not implemented_.
 
