@@ -79,7 +79,7 @@ these 3 steps are done in a until we passed over all of the edges for each chrom
 8. **Drawing final temp figure** - drawing a figure with the base CNV and blue lines for each of the edges  
 9. **saving to common_ChARM.mat** -  `segmental_aneuploidy` variable which contain for each chromosome the location of the break in precentages.
 
-These data is later been loaded by processing4.m when creating the figures of CNV and SNP and there segments with the same rounded ploidy (0.5 is rounded to 1) are merged also and that is the final segmentation.
+This data is later been loaded by processing4.m when creating the figures of CNV and SNP and there segments with the same rounded ploidy (0.5 is rounded to 1) are merged also and that is the final segmentation.
 
 
 
