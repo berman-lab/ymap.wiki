@@ -4,6 +4,7 @@ The ChARM_v4.m file in WGSeq and RADseq is initiated by processing2.m during dat
 The algorithm is an implementation of the algorithm as descirbed in the article (with multiple changes):  
 [Accurate detection of aneuploidies in array CGH and gene expression microarray data](https://www.ncbi.nlm.nih.gov/pubmed/15284100)    
 
+**Note:** Italic text represents changes from the original paper.
 
 The algorithm use the following default values: (These values appear to come from the original code but are not stated in the article)
 ```matlab 
@@ -36,7 +37,7 @@ The variable is loaded from Common_CNV.mat that was created by processing1.m (in
    * Median filter 
    * Smoothing filter 
    * Differentiation Filter
-3. **Applying another smoothing filter after diffrentation** - this was added by darren and doesn't appear in the article
+3. **Applying another smoothing filter after diffrentation** - _this was added by darren and doesn't appear in the article_.
 4. **Finding local maxima & minima** - for each chromosome local maximum and minimum is found by the following function:  
 ```matlab 
 function [pks,locs] = findpeaks(X);
@@ -64,11 +65,15 @@ end
 ```
 the local minimum and maximum for each chromosome is been saved to a variable named `locs` where each char has a cell  
 5. **Generating temp figures** - the following figures are been generated:  
-   * fig.ChARM_test.1 - the basic CNV data for each chromosome 
-   * fig.ChARM_test.2 - the CNV data after median filter 
-   * fig.ChARM_test.3 - the CNV data after smoothing
-   * fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing  
-6. **Expectation-Maximization Edge-Placement Algorithm** - preformed as described in the article, according to the article this part should do number of iterations, but currently only one iteration is been done  
-7. **Window Similarity test** - 
+* fig.ChARM_test.1 - the basic CNV data for each chromosome 
+* fig.ChARM_test.2 - the CNV data after median filter  
+* fig.ChARM_test.3 - the CNV data after smoothing  
+* fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing  
+
+6. **Expectation-Maximization Edge-Placement Algorithm** - preformed as described in the article, _according to the article this part should do number of iterations, but currently only one iteration is been done _  
+7. **Window Similarity test** - According to the article this step should be done by calculating SNR and determining SNR threshold that will change after number of iterations until convergence. the current  
+
+**Window significance analysis** -  _this step is described in the article but it's not implemented_.
+
 
 
