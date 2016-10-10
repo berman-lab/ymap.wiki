@@ -64,14 +64,17 @@ function [pks,locs] = findpeaks(X);
 end
 ```
 the local minimum and maximum for each chromosome is been saved to a variable named `locs` where each char has a cell  
-5. **Generating temp figures** - the following figures are been generated:  
+5. **Generating temp figures** - the following figures are been generated (if `temp_figures` variable is set to true):  
 * fig.ChARM_test.1 - the basic CNV data for each chromosome 
 * fig.ChARM_test.2 - the CNV data after median filter  
 * fig.ChARM_test.3 - the CNV data after smoothing  
 * fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing   
 
 6. **Expectation-Maximization Edge-Placement Algorithm** - preformed as described in the article, _according to the article this part should do number of iterations, but currently only one iteration is been done _  
-7. **Window Similarity test** - According to the article this step should be done by calculating SNR and determining SNR threshold that will change after number of iterations until convergence. the current  
+7. **Window Similarity test** - According to the article this step should be done by calculating SNR and determining SNR threshold that will change after number of iterations until convergence. the current implementation calculate the SNR and doesn't include the convergence code. instead the following steps are been done: (edge means suspected breakpoints)
+* **Converting edge pairs that are too close into single edges** - if there are edges with 1 bin space between them then they will be converted to one by saving only the higher edge position. (unless it is the first edge, if so the higher edge will be removed)
+* **med_delta calculation** -  
+
 **Window significance analysis** -  _this step is described in the article but it's not implemented_.
 
 
