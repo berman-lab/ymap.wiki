@@ -1,9 +1,12 @@
-The ChARM_v4.m file in WGSeq and RADseq is initiated by processing2.m during dataset installation.
-The algorithm is an implementation of the algorithm as descirbed in the article [Accurate detection of aneuploidies in array CGH and gene expression microarray data.](https://www.ncbi.nlm.nih.gov/pubmed/15284100)  
-with multiple changes.
+## General  
 
-The algorithm use the following default values:
-`-
+The ChARM_v4.m file in WGSeq and RADseq is initiated by processing2.m during dataset installation.  
+The algorithm is an implementation of the algorithm as descirbed in the article (with multiple changes):  
+[Accurate detection of aneuploidies in array CGH and gene expression microarray data](https://www.ncbi.nlm.nih.gov/pubmed/15284100)    
+
+
+The algorithm use the following default values: (These values appear to come from the original code but are not stated in the article)
+```matlab 
 % default values from ChARMRunner.java.   Values in brackets represent values chosen for Seq data.
 median_window_width   = 9;		% Median filter window size.        [9]
 smooth_window_width   = 9;		% Smoothing filter window size.     [9]
@@ -23,8 +26,10 @@ start_likelihood      = -1000000;	% Starting likelihood value for EM iterations.
 min_window            = 2;		% Minimum allowable window size (windows smaller than this are discarded during EM iterations).
 
 edge_nearness_limit   = 2;		% Edge pairs closer than this are converted to a single edge.
-SNR_threshold         = 4;		% Signal to Noise threshold for identifying side windows as the same.`
+SNR_threshold         = 4;		% Signal to Noise threshold for identifying side windows as the same.
+```
 
-## Detailed explanation of the steps in ChARM algorithm:
-1. Loading CNVplot2 variable from Common_CNV.mat that was created by processing1.m (in CNV_v6_6.m), the variable contains a cell for each chromosome. each chromosome cell contains a vector in the length of the number of bins in that chromosome where each value is the average read count for the current bin divided by the median read count across all of the bins taking into account the biases if a bias was chosen.
+## Detailed explanation of the steps in ChARM algorithm 
+1. **Loading CNVplot2 variable** - the variable contains a cell for each chromosome and each chromosome cell contains a vector in the length of the number of bins in that chromosome. Each value in the vector is the average read count for the current bin divided by the median of the read count across all of the bins in all of the chromosomes taking into account the biases if a bias was chosen.  
+The variable is loaded from Common_CNV.mat that was created by processing1.m (in CNV_v6_6.m)
 2. 
