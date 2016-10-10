@@ -62,7 +62,7 @@ function [pks,locs] = findpeaks(X);
 	end
 end
 ```
-the local minimum and maximum for each chromosome is been saved to a variable named `locs` where each char has a cell
+the local minimum and maximum for each chromosome is been saved to a variable named `locs` where each char has a cell  
 5. **Generating temp figures** - the following figures are been generated:  
    * fig.ChARM_test.1 - the basic CNV data for each chromosome 
    * fig.ChARM_test.2 - the CNV data after median filter 
