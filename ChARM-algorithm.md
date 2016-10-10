@@ -32,4 +32,8 @@ SNR_threshold         = 4;		% Signal to Noise threshold for identifying side win
 ## Detailed explanation of the steps in ChARM algorithm 
 1. **Loading CNVplot2 variable** - the variable contains a cell for each chromosome and each chromosome cell contains a vector in the length of the number of bins in that chromosome. Each value in the vector is the average read count for the current bin divided by the median of the read count across all of the bins in all of the chromosomes taking into account the biases if a bias was chosen.  
 The variable is loaded from Common_CNV.mat that was created by processing1.m (in CNV_v6_6.m)
-2. 
+2. **Edge detection filter** - the following filters are been applied to CNVplot2 according to the article:  
+   * Median filter 
+   * Smoothing filter 
+   * Differentiation Filter
+3. **Applying another smoothing filter after diffrentation** - this was added by darren and doesn't appear in the article
