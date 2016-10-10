@@ -68,12 +68,15 @@ the local minimum and maximum for each chromosome is been saved to a variable na
   + fig.ChARM_test.1 - the basic CNV data for each chromosome  
   + fig.ChARM_test.2 - the CNV data after median filter  
   + fig.ChARM_test.3 - the CNV data after smoothing  
-  + fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing  
+  + fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing, with blue bars for maximum points and red bars for minimum points 
 6. **Expectation-Maximization Edge-Placement Algorithm** - preformed as described in the article, _according to the article this part should do number of iterations, but currently only one iteration is been done. _ 
 7. **Window Similarity test** - According to the article this step should be done by calculating SNR and determining SNR threshold that will change after number of iterations until convergence. the current implementation calculate the SNR and doesn't include the convergence code.  
 _instead the following steps are been done:_ (edge means suspected breakpoints)
       + **Converting edge pairs that are too close into single edges** - if there are edges with 1 bin space between them then they will be converted to one by saving only the higher edge position. (unless it is the first edge, if so the higher edge will be removed)
-      + **med_delta calculation** - running over all of the edges inner edges (meaning not the first and the last) and finding for each edge the median of it's adjacent windows (the adjacent windows are defined by the next and previous edges) then save the difference into a variable named
+      + **med_delta calculation** - running over all of the edges inner edges (meaning not the first and the last) and finding for each edge the median of it's adjacent windows (the adjacent windows are defined by the next and previous edges) then save the difference into a variable named `med_delta` (where each edge has a cell)
+then _the first value in `med_delta` is been overwrite with 1000 (extremely large value)_ and a 1000 value is also been added at the end.
+      + **Removing edges** - 
+8. **Drawing final temp figure** - drawing a figure with the base CNV and blue lines for each of the edges
 
 **Window significance analysis** -  _this step is described in the article but it's not implemented_.
 
