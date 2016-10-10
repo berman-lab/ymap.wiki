@@ -67,7 +67,8 @@ the local minimum and maximum for each chromosome is been saved to a variable na
    * fig.ChARM_test.1 - the basic CNV data for each chromosome 
    * fig.ChARM_test.2 - the CNV data after median filter 
    * fig.ChARM_test.3 - the CNV data after smoothing
-   * fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing
-6. **Expectation-Maximization Edge-Placement Algorithm** - preformed 
+   * fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing  
+6. **Expectation-Maximization Edge-Placement Algorithm** - preformed as described in the article, according to the article this part should do number of iterations, but currently only one iteration is been done  
+7. **Window Similarity test** - 
 
 
