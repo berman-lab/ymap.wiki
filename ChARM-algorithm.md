@@ -68,11 +68,10 @@ the local minimum and maximum for each chromosome is been saved to a variable na
 * fig.ChARM_test.1 - the basic CNV data for each chromosome 
 * fig.ChARM_test.2 - the CNV data after median filter  
 * fig.ChARM_test.3 - the CNV data after smoothing  
-* fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing  
+* fig.ChARM_test.4 - the CNV data after diffrentation and second smoothing   
 
 6. **Expectation-Maximization Edge-Placement Algorithm** - preformed as described in the article, _according to the article this part should do number of iterations, but currently only one iteration is been done _  
 7. **Window Similarity test** - According to the article this step should be done by calculating SNR and determining SNR threshold that will change after number of iterations until convergence. the current  
-
 **Window significance analysis** -  _this step is described in the article but it's not implemented_.
 
 
