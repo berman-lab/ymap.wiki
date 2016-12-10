@@ -1,11 +1,11 @@
-Ymap should work on any *nix environment. It may work on Windows, though it was not tested. The biggest problem seems to be samtools (which are no cross platform), but that perhaps can be [solved with Cygwin](http://azaleasays.com/2014/09/29/install-samtools-in-cygwin/).
+Ymap should work on any *nix environment. It may work on Windows, though it was not tested. The biggest problem seems to be samtools (which is not officially supported for Windows), but that perhaps can be [solved with Cygwin](http://azaleasays.com/2014/09/29/install-samtools-in-cygwin/).
 
 1. Install and set up Apache. Run Apache with the basic configuration to make sure it works with [http://localhost/](http://localhost/). (On Mac, steps 1-3 are documented [here](http://jason.pureconcepts.net/2014/11/install-apache-php-mysql-mac-os-x-yosemite/) for Yosemite and [here](http://jason.pureconcepts.net/2012/10/install-apache-php-mysql-mac-os-x/) for previous versions.)
-2. Set up the PHP plugin for Apache. Test it with (for example) the phpinfo() call. and install [php-GD](http://php.net/manual/en/image.installation.php)
+2. Set up the PHP plugin for Apache. Test it with (for example) the phpinfo() call. Also install [php-GD](http://php.net/manual/en/image.installation.php).
 3. In httpd.conf set the DocumentRoot and Directory settings to point to Ymap’s directory (or otherwise point to Ymap's folder, for example with virtual hosts).
 4. In php.ini, set the [date.timezone](http://php.net/manual/en/datetime.configuration.php#ini.date.timezone), otherwise there will be a lot of junk errors regarding it in Apache’s error log.
 5. In Ymap’s directory, create a ‘users’ directory.
-  1. Add your own user to the _www group with the command: ‘sudo dseditgroup -o edit -a your_username -t user _www’.
+  1. Add your own user to the _www group with the command: ‘sudo dseditgroup -o edit -a your_username -t user _www’ (if you're installing on Linux, the httpd group may be 'www-data' or even something else).
   2. Set the group of ‘users’ to _www (or whatever group Apache uses) with the command: ‘chown :_www users’.
   3. Add write permissions for the group with the command: ‘chmod g+w users’.
   4. Optional - within 'users' there may be a special user, 'default', the data in which is shared among all other users. This is useful, for example, in setting up reference genomes for all system users. If you use this option, make sure it has the same permissions as the the 'users' parent folder.
@@ -13,7 +13,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) - [2.1.0](https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.1.0/)
   2. [samtools](http://samtools.sourceforge.net) - [1.3.1](https://sourceforge.net/projects/samtools/files/samtools/1.3.1/) (the linked file is a source distribution, needs to be compiled)
   3. [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - 7 (for GATK) and 6 (for FastQC and Picard tools)
-  4. [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - [0.10.1](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.10.1.dmg)
+  4. [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - 0.10.1 (downloads for [Mac](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.10.1.dmg), for [Windows/Linux](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.10.1.dmg))
     1. On Mac: note that the executable itself is under the /Contents/Resources/Java directory.
     2. On Mac: version 0.10.1 doesn’t have execute permissions on the fastqc executable, so make sure to chmod +x it.
   5. [GATK](https://www.broadinstitute.org/gatk/) - 2.8 - needs to be built from source (as old binaries are not available). [Get the repo from github](https://github.com/broadgsa/gatk-protected/), check out the 2.8 tag ('git checkout 2.8'), install ant, go to the GATK directory in the terminal, and run 'ant clean dist'.
